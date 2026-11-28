@@ -8,7 +8,7 @@ Geofencing and vehicle tracking with real-time alerts. Draw zones on a map, regi
 | **Backend API** | https://geofence-backend-dz00.onrender.com ([`/health`](https://geofence-backend-dz00.onrender.com/health)) |
 | **WebSocket** | `wss://geofence-backend-dz00.onrender.com/ws/alerts` |
 | **Docker Hub** | [`mandalvashkar/geofence-backend`](https://hub.docker.com/r/mandalvashkar/geofence-backend) (`docker pull mandalvashkar/geofence-backend:latest`) |
-| **Video walkthrough** | _add link_ |
+| **Video walkthrough** | [Live demo (5 min, Google Drive)](https://drive.google.com/file/d/14wSHnmTHU82iFfTu6cqgZVeXlsrIO8Sw/view?usp=sharing) |
 
 > The backend runs on Render's free plan, which sleeps after 15 minutes of inactivity. The first request after that can take ~50 s while it wakes up; the frontend shows "Reconnecting…" until then.
 
